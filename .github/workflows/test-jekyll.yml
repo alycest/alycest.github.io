@@ -25,8 +25,13 @@ jobs:
       - name: Build website
         run: jekyll build
 
+      - name: Remove old Wix files from preview
+        run: rm -rf _site/wix
+
       - name: Upload website preview
         uses: actions/upload-artifact@v4
         with:
           name: squirly-website-preview
           path: _site/
+
+
