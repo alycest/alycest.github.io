@@ -24,3 +24,9 @@ jobs:
 
       - name: Build website
         run: jekyll build
+
+      - name: Upload website preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: squirly-website-preview
+          path: _site/
