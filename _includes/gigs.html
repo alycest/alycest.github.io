@@ -1,0 +1,23 @@
+<!-- GIGS SECTION -->
+<!-- EDIT SHOWS IN _data/gigs.yml, NOT HERE -->
+<section class="section section-dark" id="gigs">
+  <div class="container">
+    <p class="eyebrow">Out and about</p>
+    <h2>Catch ya at a gig!</h2>
+    <p class="lead">Come for the comedy. Stay because you've already paid.</p>
+    <p>G'day big horses! You up and about? Here's where you can catch me next.</p>
+
+    {% assign upcoming_gigs = site.data.gigs | sort: 'sort_date' %}
+    {% for gig in upcoming_gigs %}
+    <article class="gig-card">
+      <div>
+        <p class="eyebrow">{{ gig.date | escape }}</p>
+        <h3>{{ gig.show | escape }}</h3>
+        <p>{{ gig.venue | escape }}</p>
+        {% if gig.note %}<p>{{ gig.note | escape }}</p>{% endif %}
+      </div>
+      <a class="button ticket-button" href="{{ gig.ticket_url | escape }}" target="_blank" rel="noopener noreferrer">🎟 {{ gig.button_text | escape }} ↗</a>
+    </article>
+    {% endfor %}
+  </div>
+</section>
