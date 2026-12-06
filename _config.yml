@@ -1,0 +1,11 @@
+# GitHub Pages / Jekyll configuration
+# relative_url works for custom domains and project sites.
+title: Squirly
+description: Perth stand-up comedy, fishing and Chumming Up podcast
+markdown: kramdown
+# Leave these blank for the existing custom-domain deployment.
+# For a project site without a custom domain, set baseurl to /repository-name.
+url: ""
+baseurl: ""
+exclude:
+  - README.md
