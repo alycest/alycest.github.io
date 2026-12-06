@@ -1,0 +1,37 @@
+name: Test Jekyll Website
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout website
+        uses: actions/checkout@v4
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+
+      - name: Install Jekyll
+        run: gem install jekyll
+
+      - name: Build website
+        run: jekyll build
+
+      - name: Remove old Wix files from preview
+        run: rm -rf _site/wix
+
+      - name: Upload website preview
+        uses: actions/upload-artifact@v4
+        with:
+          name: squirly-website-preview
+          path: _site/
+
+
