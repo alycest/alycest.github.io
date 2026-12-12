@@ -141,7 +141,6 @@ p { max-width: 680px; }
 .podcast-grid { display: grid; grid-template-columns: minmax(270px, 440px) 1fr; gap: 54px; align-items: center; margin-top: 35px; }
 .podcast-image { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 20px 50px #092b4533; }
 .podcast-lead { color: #0b628d; font-weight: 800; }
-.fishing-note { border-top: 1px solid #b9d7e7; padding-top: 24px; margin-top: 50px; color: #31546a; }
 
 /* 06. BOOKINGS */
 .section-contact { background: linear-gradient(125deg, var(--ocean), var(--navy)); }
