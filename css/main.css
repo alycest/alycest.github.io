@@ -98,3 +98,83 @@ p { max-width: 680px; }
   .hero-image { height: 420px; }
   .contact-card { padding: 24px; }
 }
+
+/* ============================================================
+   ABOUT SECTION - SOCIAL MEDIA ICONS -- 12 Dec 2026
+   ============================================================ */
+
+/* Social media icon layout */
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+/* Individual social media buttons */
+
+.social-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+  padding: 0;
+
+  border-radius: 6px;
+
+  color: #ffffff;
+  text-decoration: none;
+
+  transition: transform 0.15s ease,
+              filter 0.15s ease;
+}
+
+/* Social media icon size */
+
+.social-button svg {
+  width: 25px;
+  height: 25px;
+  flex-shrink: 0;
+}
+
+/* Instagram - original gradient colours */
+
+.social-button.instagram {
+  background: linear-gradient(
+    45deg,
+    #feda75,
+    #fa7e1e,
+    #d62976,
+    #962fbf,
+    #4f5bd5
+  );
+}
+
+/* Facebook - original blue */
+
+.social-button.facebook {
+  background: #1877f2;
+}
+
+/* YouTube - original red */
+
+.social-button.youtube {
+  background: #ff0033;
+}
+
+/* Hover effects */
+
+.social-button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-2px);
+}
+
+/* Keyboard accessibility */
+
+.social-button:focus-visible {
+  outline: 3px solid var(--ocean);
+  outline-offset: 3px;
+}
