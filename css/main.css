@@ -111,6 +111,11 @@ p { max-width: 680px; }
   background: #ff0033;
 }
 
+/* Spotify - orginal green */
+.social-button.spotify {
+  color: #1DB954;
+}
+
 /* Hover effects */
 
 .social-button:hover {
